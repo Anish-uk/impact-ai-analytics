@@ -1,0 +1,31 @@
+# --- AI & Credentials ---
+# Never upload your API keys!
+.env
+secret.py
+auth.json
+
+# --- Python & Environment ---
+# No need to upload the 100MB+ virtual environment
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Database & Local Data ---
+# Keep your data files local, especially if they contain private info
+*.csv
+*.xlsx
+*.sql
+*.sqlite
+
+# --- IDEs & OS ---
+# Local settings for your code editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Dashboard/Streamlit ---
+.streamlit/config.toml
